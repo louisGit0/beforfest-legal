@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>BeForFest — Informations légales</title>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555;
+      --accent: #6d28d9;
+      --border: #e5e5e5;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      color: var(--muted);
+      margin: 0 0 36px;
+      font-size: 1.05rem;
+    }
+    .cards {
+      display: grid;
+      gap: 16px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    a.card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    a.card .title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin: 0 0 4px;
+      color: var(--accent);
+    }
+    a.card .desc {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>BeForFest</h1>
+    <p class="lead">Jeu de soirée pour adultes. Pages d'information légale de l'application.</p>
+
+    <nav class="cards" aria-label="Pages légales">
+      <a class="card" href="support.html">
+        <p class="title">Assistance</p>
+        <p class="desc">Aide, FAQ et contact pour les utilisateurs de l'application.</p>
+      </a>
+      <a class="card" href="privacy.html">
+        <p class="title">Politique de confidentialité</p>
+        <p class="desc">Quelles données sont traitées et comment exercer vos droits.</p>
+      </a>
+    </nav>
+
+    <footer>
+      <p>Contact : <a href="mailto:louis.s06@outlook.com">louis.s06@outlook.com</a></p>
+      <p>Application destinée à un public adulte (17+).</p>
+    </footer>
+  </main>
+</body>
+</html>
